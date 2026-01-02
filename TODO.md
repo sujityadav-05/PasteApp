@@ -1,0 +1,5 @@
+- [x] Fix Home.jsx: Add setSearchParams to useSearchParams destructuring and fix paste object syntax error
+- [x] Fix Paste.jsx: Add import for useSelector from react-redux
+- [x] Fix main.jsx: Remove unused toast import
+- [x] Rename store.jsx to store.js to resolve react-refresh warning
+- [ ] Run lint again to verify fixes

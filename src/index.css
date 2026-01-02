@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Base Theme */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0b0f16; /* smooth dark */
+  color: #e5e7eb;
+}
+
+/* Root container */
+#root {
+  min-height: 100vh;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Remove default Vite demo styles completely */
